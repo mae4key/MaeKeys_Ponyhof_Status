@@ -1,0 +1,528 @@
+{
+  "generated_at": "2026-12-11T23:00:40+00:00",
+  "public_ip": "185.203.133.2",
+  "final": true,
+  "servers": [
+    {
+      "id": "bf1942-ponyhof-1",
+      "game": "Battlefield 1942",
+      "name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "kursk",
+        "mode": "coop",
+        "mod": "Vanilla",
+        "max_players": 32,
+        "settings": [
+          [
+            "Time limit",
+            "33 min"
+          ],
+          [
+            "Ticket ratio",
+            "300"
+          ],
+          [
+            "Rounds per map",
+            "1"
+          ],
+          [
+            "Team ratio",
+            "3 : 5"
+          ],
+          [
+            "Friendly fire",
+            "on"
+          ],
+          [
+            "PunkBuster",
+            "off"
+          ]
+        ],
+        "server_name": "MaeKeys Ponyhof BF1942"
+      },
+      "last_seen": "2026-12-11T22:59:39+00:00"
+    },
+    {
+      "id": "bf1942-ponyhof-2",
+      "game": "Battlefield 1942",
+      "name": "MaeKeys Ponyhof",
+      "server_name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "battle of the bulge",
+        "mode": "coop",
+        "mod": "Vanilla",
+        "max_players": 32,
+        "settings": [
+          [
+            "Time limit",
+            "20 min"
+          ],
+          [
+            "Ticket ratio",
+            "500"
+          ],
+          [
+            "Rounds per map",
+            "1"
+          ],
+          [
+            "Team ratio",
+            "1 : 1"
+          ],
+          [
+            "Friendly fire",
+            "on"
+          ],
+          [
+            "PunkBuster",
+            "off"
+          ]
+        ],
+        "server_name": "MaeKeys Ponyhof BF1942 (2)"
+      },
+      "last_seen": "2026-12-01T18:54:15+00:00",
+      "config_lock": "none"
+    },
+    {
+      "id": "bfv-ponyhof-1",
+      "game": "Battlefield Vietnam",
+      "name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "OPERATION GAME WARDEN",
+        "mode": "coop",
+        "mod": "Vanilla",
+        "max_players": 32,
+        "settings": [
+          [
+            "Time limit",
+            "30 min"
+          ],
+          [
+            "Ticket ratio",
+            "500"
+          ],
+          [
+            "Rounds per map",
+            "1"
+          ],
+          [
+            "Team ratio",
+            "3 : 5"
+          ],
+          [
+            "Friendly fire",
+            "on"
+          ],
+          [
+            "PunkBuster",
+            "off"
+          ]
+        ],
+        "server_name": "MaeKeys Ponyhof BFVietnam"
+      },
+      "last_seen": "2026-12-11T22:59:39+00:00"
+    },
+    {
+      "id": "bfv-ponyhof-2",
+      "game": "Battlefield Vietnam",
+      "name": "MaeKeys Ponyhof",
+      "server_name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "OPERATION IRVING",
+        "mode": "coop",
+        "mod": "Vanilla",
+        "max_players": 32,
+        "settings": [
+          [
+            "Time limit",
+            "20 min"
+          ],
+          [
+            "Ticket ratio",
+            "300"
+          ],
+          [
+            "Rounds per map",
+            "1"
+          ],
+          [
+            "Team ratio",
+            "5 : 3"
+          ],
+          [
+            "Friendly fire",
+            "on"
+          ],
+          [
+            "PunkBuster",
+            "off"
+          ]
+        ],
+        "server_name": "MaeKey-PH Discord PonyCheck"
+      },
+      "last_seen": "2026-12-05T22:59:44+00:00",
+      "config_lock": "none"
+    },
+    {
+      "id": "bf2-ponyhof-1",
+      "game": "Battlefield 2",
+      "name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "Great Wall",
+        "mode": "gpm_coop",
+        "mod": "Vanilla",
+        "max_players": 32,
+        "settings": [
+          [
+            "Time limit",
+            "45 min"
+          ],
+          [
+            "Ticket ratio",
+            "500"
+          ],
+          [
+            "Rounds per map",
+            "1"
+          ],
+          [
+            "Team ratio",
+            "2 : 3"
+          ],
+          [
+            "Friendly fire",
+            "on"
+          ],
+          [
+            "PunkBuster",
+            "off"
+          ],
+          [
+            "Map size",
+            "16"
+          ]
+        ],
+        "server_name": "MaeKeys Ponyhof BF2"
+      },
+      "last_seen": "2026-12-11T22:59:39+00:00"
+    },
+    {
+      "id": "bf2-ponyhof-2",
+      "game": "Battlefield 2",
+      "name": "MaeKeys Ponyhof",
+      "server_name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "Dragon Valley",
+        "mode": "gpm_cq",
+        "mod": "Vanilla",
+        "max_players": 32,
+        "settings": [
+          [
+            "Time limit",
+            "no limit"
+          ],
+          [
+            "Ticket ratio",
+            "500"
+          ],
+          [
+            "Rounds per map",
+            "1"
+          ],
+          [
+            "Team ratio",
+            "2 : 1"
+          ],
+          [
+            "Friendly fire",
+            "on"
+          ],
+          [
+            "PunkBuster",
+            "off"
+          ],
+          [
+            "Map size",
+            "16"
+          ]
+        ],
+        "server_name": "MaeKey-PH Discord MaeKey"
+      },
+      "last_seen": "2026-11-27T08:54:54+00:00",
+      "config_lock": "none"
+    },
+    {
+      "id": "bf2142-ponyhof-1",
+      "game": "Battlefield 2142",
+      "name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "The_Hell",
+        "mode": "gpm_coop",
+        "mod": "Vanilla",
+        "max_players": 32,
+        "settings": [
+          [
+            "Time limit",
+            "45 min"
+          ],
+          [
+            "Ticket ratio",
+            "500"
+          ],
+          [
+            "Rounds per map",
+            "1"
+          ],
+          [
+            "Team ratio",
+            "10 : 7"
+          ],
+          [
+            "Friendly fire",
+            "on"
+          ],
+          [
+            "PunkBuster",
+            "off"
+          ],
+          [
+            "Map size",
+            "16"
+          ]
+        ],
+        "server_name": "MaeKeys Ponyhof BF2142"
+      },
+      "last_seen": "2026-12-11T22:59:39+00:00"
+    },
+    {
+      "id": "bf2142-ponyhof-2",
+      "game": "Battlefield 2142",
+      "name": "MaeKeys Ponyhof",
+      "server_name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "Air_Bavaria",
+        "mode": "gpm_coop",
+        "mod": "Vanilla",
+        "max_players": 20,
+        "settings": [
+          [
+            "Time limit",
+            "50 min"
+          ],
+          [
+            "Ticket ratio",
+            "550"
+          ],
+          [
+            "Rounds per map",
+            "1"
+          ],
+          [
+            "Friendly fire",
+            "on"
+          ],
+          [
+            "PunkBuster",
+            "off"
+          ],
+          [
+            "Map layout",
+            "16 players"
+          ]
+        ],
+        "server_name": "MaeKey-PH Discord MaeKey"
+      },
+      "last_seen": "2026-11-26T10:30:11+00:00",
+      "config_lock": "none"
+    },
+    {
+      "id": "mohaa-ponyhof-1",
+      "game": "Medal of Honor: Allied Assault",
+      "name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "mp_malta_dm",
+        "mode": "Free-For-All",
+        "mod": "Breakthrough",
+        "max_players": 10,
+        "settings": [
+          [
+            "Time limit",
+            "45 min"
+          ],
+          [
+            "Frag limit",
+            "no limit"
+          ]
+        ],
+        "server_name": "MaeKeys Ponyhof MOHAA BT"
+      },
+      "last_seen": "2026-12-11T22:59:39+00:00"
+    },
+    {
+      "id": "mohaa-ponyhof-2",
+      "game": "Medal of Honor: Allied Assault",
+      "name": "MaeKeys Ponyhof",
+      "server_name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "mohdm5",
+        "mode": "Team-Match",
+        "mod": "Spearhead",
+        "max_players": 10,
+        "settings": [
+          [
+            "Time limit",
+            "45 min"
+          ],
+          [
+            "Frag limit",
+            "no limit"
+          ]
+        ],
+        "server_name": "MaeKeys Ponyhof MOHAA SH"
+      },
+      "last_seen": "2026-11-22T13:52:35+00:00",
+      "config_lock": "none"
+    },
+    {
+      "id": "mohpa-ponyhof-1",
+      "game": "Medal of Honor: Pacific Assault",
+      "name": "MaeKeys Ponyhof",
+      "status": "offline",
+      "map": "",
+      "mode": "",
+      "mod": "",
+      "players": 0,
+      "max_players": 0,
+      "scoreboard": [],
+      "tickets": [],
+      "last": {
+        "map": "mp_airfield_inv",
+        "mode": "Free-For-All",
+        "mod": "",
+        "max_players": 10,
+        "settings": [
+          [
+            "Time limit",
+            "45 min"
+          ],
+          [
+            "Frag limit",
+            "no limit"
+          ]
+        ],
+        "server_name": "MaeKeys Ponyhof MOHPA"
+      },
+      "last_seen": "2026-12-11T22:59:39+00:00"
+    }
+  ],
+  "operating_hours": {
+    "mon": {
+      "start": "18:30",
+      "end": "22:30"
+    },
+    "tue": {
+      "start": "18:30",
+      "end": "22:30"
+    },
+    "wed": {
+      "start": "18:30",
+      "end": "22:30"
+    },
+    "thu": {
+      "start": "18:30",
+      "end": "24:00"
+    },
+    "fri": {
+      "start": "18:30",
+      "end": "24:00"
+    },
+    "sat": {
+      "start": "16:30",
+      "end": "24:00"
+    },
+    "sun": {
+      "start": "16:30",
+      "end": "22:30"
+    }
+  }
+}
